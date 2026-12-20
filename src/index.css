@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Cream / ink / ember — three-colour palette */
+    --background: 40 33% 94%;
+    --foreground: 30 12% 10%;
+    --card: 40 30% 91%;
+    --card-foreground: 30 12% 10%;
+    --popover: 40 33% 94%;
+    --popover-foreground: 30 12% 10%;
+    --primary: 17 76% 40%;
+    --primary-foreground: 40 33% 96%;
+    --secondary: 40 25% 89%;
+    --secondary-foreground: 30 12% 10%;
+    --muted: 40 22% 88%;
+    --muted-foreground: 34 8% 38%;
+    --accent: 17 76% 40%;
+    --accent-foreground: 40 33% 96%;
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 40 33% 96%;
+    --border: 38 18% 82%;
+    --input: 38 18% 82%;
+    --ring: 17 76% 40%;
+    --radius: 0.25rem;
+    --surface: 40 30% 91%;
+    --surface-elevated: 40 28% 89%;
+    --glow: 17 76% 40%;
+  }
+
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-background text-foreground font-sans antialiased; }
+  ::selection { @apply bg-primary/20 text-foreground; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-primary; }
+}
+
+@layer components {
+  .container-narrow { @apply max-w-[1200px] mx-auto px-6 md:px-10; }
+  .section-padding { @apply py-20 md:py-28; }
+  .eyebrow { @apply font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-sm border px-6 py-3.5 text-sm font-medium transition-colors duration-200; }
+  .btn-solid { @apply btn border-foreground bg-foreground text-background hover:border-primary hover:bg-primary; }
+  .btn-line { @apply btn border-foreground/25 text-foreground hover:border-primary hover:text-primary; }
+}
