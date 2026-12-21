@@ -42,7 +42,7 @@ export const projects: Project[] = [
       { value: "6", label: "tables per merge, max" },
       { value: "10 min", label: "email OTP expiry" },
     ],
-    shots: { desktop: null, tablet: null, mobile: null },
+    shots: { desktop: "/projects/tableflow/desktop.png", tablet: "/projects/tableflow/tablet.png" },
     sections: [
       { title: "Problem", rows: [
         { label: "The goal", text: "Give a restaurant one place to manage its floor plan, bookings and availability — without double-booking tables, even when tables are merged for larger parties." },
@@ -103,7 +103,7 @@ export const projects: Project[] = [
       { value: "50+", label: "data points per response" },
       { value: "30+", label: "vendor responses compared" },
     ],
-    shots: { desktop: null },
+    shots: {  },
     sections: [
       { title: "Problem", rows: [
         { label: "The problem", text: "Turning business requirements into an RFP, then reading and comparing every vendor reply by hand, took about 4 hours per evaluation." },
@@ -136,7 +136,7 @@ export const projects: Project[] = [
       { value: "5+", label: "responsive breakpoints" },
       { value: "20+", label: "pull requests" },
     ],
-    shots: { desktop: null, tablet: null, mobile: null },
+    shots: { desktop: "/projects/tradiify/desktop.png", mobile: "/projects/tradiify/mobile.png" },
     sections: [
       { title: "Requirement", rows: [
         { label: "The brief", text: "Convert a finished Figma design into a production website, faithful to the design and fully responsive." },
